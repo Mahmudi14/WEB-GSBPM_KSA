@@ -508,57 +508,57 @@ const phases = [
 
 const teamMembers = [
   {
-    name: "Nama Anggota 1",
+    name: "Mudi",
     role: "Anggota Tim",
     photo: "assets/team-1.jpg",
   },
   {
-    name: "Nama Anggota 2",
+    name: "Masdar",
     role: "Anggota Tim",
     photo: "assets/team-2.jpg",
   },
   {
-    name: "Nama Anggota 3",
+    name: "Montoya",
     role: "Anggota Tim",
     photo: "assets/team-3.jpg",
   },
   {
-    name: "Nama Anggota 4",
+    name: "Mita",
     role: "Anggota Tim",
     photo: "assets/team-4.jpg",
   },
   {
-    name: "Nama Anggota 5",
+    name: "Anhar",
     role: "Anggota Tim",
     photo: "assets/team-5.jpg",
   },
   {
-    name: "Nama Anggota 6",
+    name: "Kevin",
     role: "Anggota Tim",
     photo: "assets/team-6.jpg",
   },
   {
-    name: "Nama Anggota 7",
+    name: "Dolin",
     role: "Anggota Tim",
     photo: "assets/team-7.jpg",
   },
   {
-    name: "Nama Anggota 8",
+    name: "Yuyun",
     role: "Anggota Tim",
     photo: "assets/team-8.jpg",
   },
   {
-    name: "Nama Anggota 9",
+    name: "Fadhil",
     role: "Anggota Tim",
     photo: "assets/team-9.jpg",
   },
   {
-    name: "Nama Anggota 10",
+    name: "Tasya",
     role: "Anggota Tim",
     photo: "assets/team-10.jpg",
   },
   {
-    name: "Nama Anggota 11",
+    name: "Nurul",
     role: "Anggota Tim",
     photo: "assets/team-11.jpg",
   },
