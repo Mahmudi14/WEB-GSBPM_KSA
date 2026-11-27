@@ -1,49 +1,80 @@
-/* ========================================
-   GSBPM KSA — WEBSITE VERSION 1.0
-======================================== */
+const icons = {
+  target:
+    '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
 
-/* ========================================
-   DATA 8 FASE DAN 44 SUBPROSES
+  design:
+    '<path d="m12 3 8 18M12 3 4 21M6 16h12M12 3v5"/><circle cx="12" cy="3" r="1"/>',
 
-   Format setiap subproses:
-   1. Nama Inggris
-   2. Nama Indonesia
-   3. Implementasi KSA
-   4. Output
-   5. Bukti dukung potensial
+  settings:
+    '<circle cx="12" cy="12" r="3"/><path d="M10 2h4l1 3 3 1 3-1 2 4-3 2v3l3 2-2 4-3-1-3 1-1 3h-4l-1-3-3-1-3 1-2-4 3-2v-3L1 9l2-4 3 1 3-1z" transform="translate(1 1) scale(.92)"/>',
 
-   Seluruh implementasi merupakan draf
-   pemetaan yang perlu divalidasi.
-======================================== */
+  map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',
+
+  database:
+    '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
+
+  chart: '<path d="M3 3v18h18M7 17l5-6 4 2 5-8M17 5h4v4"/>',
+
+  megaphone: '<path d="M3 9v6h5l12 5V4L8 9zM8 15l2 6h4l-2-5M8 9v6"/>',
+
+  clipboard:
+    '<rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m9 14 2 2 5-6"/>',
+
+  workflow:
+    '<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M6 9v9h9M15 6h6v6M12 6h9"/>',
+
+  check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+
+  satellite:
+    '<path d="m7 7 5-5 5 5-5 5zM3 11l4-4 5 5-4 4zM12 12l4-4 5 5-4 4zM5 19c0-5 4-9 9-9M5 23c0-8 6-14 14-14"/>',
+
+  calendar:
+    '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 17h2"/>',
+
+  layers: '<path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/>',
+
+  book: '<path d="M12 5v16M12 5C8 2 4 3 2 4v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-2-1-6-2-10 1z"/>',
+
+  folder:
+    '<path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 9h18"/>',
+
+  file: '<path d="M6 2h8l5 5v15H6zM14 2v6h5M9 14l2 2 5-5"/>',
+
+  users:
+    '<circle cx="9" cy="7" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 4a3 3 0 0 1 0 6M18 14a5 5 0 0 1 4 5v2"/>',
+
+  user: '<circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/>',
+
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/>',
+
+  pause: '<path d="M9 5v14M15 5v14"/>',
+
+  play: '<path d="m7 4 14 8-14 8z"/>',
+};
 
 const phases = [
-  /* PHASE 01 — SPECIFY NEEDS */
-
   {
     title: "Specify Needs",
     subtitle: "Identifikasi Kebutuhan",
     icon: "target",
 
     description:
-      "Mengidentifikasi kebutuhan statistik yang mendasari penyelenggaraan Survei KSA, termasuk kebutuhan pengguna, tujuan statistik, konsep, dan ketersediaan sumber data.",
+      "Mengidentifikasi kebutuhan statistik yang mendasari penyelenggaraan Survei KSA, mencakup kebutuhan pengguna, tujuan statistik, konsep, dan ketersediaan sumber data.",
 
     input: "Kebutuhan statistik pertanian",
-
     process: "Identifikasi dan perumusan kebutuhan",
-
     output: "Rumusan kebutuhan statistik KSA",
 
-    role: "BPS dan pemangku kepentingan terkait, sesuai kewenangan.",
+    role: "BPS Pusat dan pemangku kepentingan terkait, dengan masukan satuan kerja daerah sesuai kewenangan.",
 
     subs: [
       [
         "Identify needs",
         "Identifikasi Kebutuhan",
         "Mengidentifikasi kebutuhan data luas panen padi yang objektif, akurat, dan tepat waktu untuk mendukung kebijakan pangan dan pertanian.",
-        "Rumusan kebutuhan statistik luas panen.",
+        "Rumusan kebutuhan statistik luas panen padi.",
         "Kajian kebutuhan data dan metadata kegiatan.",
       ],
-
       [
         "Consult and confirm needs",
         "Konsultasi dan Konfirmasi Kebutuhan",
@@ -51,7 +82,6 @@ const phases = [
         "Kebutuhan pengguna yang terkonfirmasi.",
         "Notulen koordinasi dan dokumentasi konsultasi.",
       ],
-
       [
         "Establish output objectives",
         "Penetapan Tujuan Output",
@@ -59,23 +89,20 @@ const phases = [
         "Tujuan dan spesifikasi umum keluaran statistik.",
         "Kerangka acuan kerja dan metadata.",
       ],
-
       [
         "Identify concepts",
         "Identifikasi Konsep",
-        "Mengidentifikasi konsep statistik yang dibutuhkan, seperti luas panen, fase pertumbuhan padi, dan kondisi lahan pertanian.",
+        "Mengidentifikasi konsep statistik yang dibutuhkan, seperti luas panen, fase pertumbuhan tanaman padi, dan kondisi lahan pertanian.",
         "Daftar konsep statistik.",
         "Dokumen konsep dan definisi.",
       ],
-
       [
         "Check data availability and suitability",
         "Pemeriksaan Ketersediaan dan Kesesuaian Data",
-        "Meninjau ketersediaan sumber data pertanian, peta lahan, citra geospasial, serta kesesuaiannya dengan kebutuhan estimasi.",
+        "Meninjau ketersediaan sumber data pertanian, peta lahan, citra geospasial, serta kesesuaiannya dengan kebutuhan estimasi luas panen.",
         "Inventarisasi sumber data dan kesenjangan informasi.",
         "Peta lahan, metadata, dan kajian sumber data.",
       ],
-
       [
         "Prepare and submit business case",
         "Penyusunan dan Pengajuan Justifikasi Kegiatan",
@@ -86,23 +113,19 @@ const phases = [
     ],
   },
 
-  /* PHASE 02 — DESIGN */
-
   {
     title: "Design",
     subtitle: "Perancangan",
-    icon: "drafting-compass",
+    icon: "design",
 
     description:
       "Merancang metodologi, instrumen, kerangka sampel, variabel, serta mekanisme pengumpulan, pengolahan, analisis, dan penyajian statistik KSA.",
 
     input: "Rumusan kebutuhan statistik",
-
     process: "Perancangan metodologi dan sistem",
-
     output: "Rancangan penyelenggaraan KSA",
 
-    role: "Tim metodologi dan tim statistik tanaman pangan, dengan masukan satuan kerja terkait.",
+    role: "Tim metodologi dan tim statistik tanaman pangan, dengan masukan dari satuan kerja terkait.",
 
     subs: [
       [
@@ -112,7 +135,6 @@ const phases = [
         "Rancangan keluaran dan produk diseminasi.",
         "Dummy tabel dan rancangan publikasi.",
       ],
-
       [
         "Design variables",
         "Perancangan Variabel",
@@ -120,7 +142,6 @@ const phases = [
         "Spesifikasi variabel dan klasifikasi.",
         "Metadata variabel dan pedoman konsep definisi.",
       ],
-
       [
         "Design collection",
         "Perancangan Pengumpulan Data",
@@ -128,7 +149,6 @@ const phases = [
         "Rancangan prosedur pengumpulan data.",
         "Pedoman dan spesifikasi instrumen pendataan.",
       ],
-
       [
         "Design frame and sample",
         "Perancangan Kerangka dan Sampel",
@@ -136,26 +156,22 @@ const phases = [
         "Desain kerangka sampel dan metode sampling.",
         "Dokumen metodologi sampling dan peta kerangka.",
       ],
-
       [
         "Design processing and analysis",
         "Perancangan Pengolahan dan Analisis",
-        "Merancang prosedur validasi, estimasi luas fase tanaman, perlakuan data bermasalah, dan metode analisis hasil KSA.",
+        "Merancang prosedur validasi, estimasi luas fase tanaman, penanganan data bermasalah, dan metode analisis hasil KSA.",
         "Rancangan metode pengolahan dan analisis.",
         "Dokumen metodologi estimasi dan aturan validasi.",
       ],
-
       [
         "Design production systems and workflows",
         "Perancangan Sistem Produksi dan Alur Kerja",
-        "Merancang hubungan sistem pendataan, pengawasan, pengolahan, analisis, serta pembagian peran pelaksana kegiatan.",
+        "Merancang hubungan sistem pendataan, pengawasan, pengolahan, analisis, diseminasi, dan pembagian peran pelaksana kegiatan.",
         "Rancangan sistem dan alur kerja KSA.",
         "Diagram proses bisnis dan spesifikasi sistem.",
       ],
     ],
   },
-
-  /* PHASE 03 — BUILD */
 
   {
     title: "Build",
@@ -163,41 +179,36 @@ const phases = [
     icon: "settings",
 
     description:
-      "Menyiapkan, mengembangkan atau menggunakan kembali, mengintegrasikan, dan menguji instrumen serta sistem produksi statistik sebelum digunakan dalam kegiatan KSA.",
+      "Menyiapkan, mengembangkan, menggunakan kembali, mengintegrasikan, dan menguji instrumen serta sistem produksi statistik sebelum digunakan dalam penyelenggaraan Survei KSA.",
 
     input: "Rancangan metodologi dan sistem",
-
     process: "Pembangunan dan pengujian sistem",
-
     output: "Sistem siap dioperasikan",
 
-    role: "Tim pengembang sistem dan tim teknis KSA sesuai kewenangan.",
+    role: "Tim pengembang sistem dan tim teknis KSA sesuai pembagian kewenangan.",
 
     subs: [
       [
         "Reuse or build collection instruments",
         "Penggunaan Kembali atau Pembangunan Instrumen",
-        "Menyiapkan atau mengembangkan aplikasi pendataan untuk merekam identitas sampel, fase tanaman, lokasi, dan dokumentasi hasil pengamatan.",
+        "Menyiapkan atau mengembangkan aplikasi pendataan untuk merekam identitas sampel, fase tanaman, lokasi, dan dokumentasi pengamatan.",
         "Instrumen pengumpulan data yang siap diuji.",
         "Dokumentasi aplikasi dan hasil pengujian instrumen.",
       ],
-
       [
         "Reuse or build processing and analysis components",
         "Pembangunan Komponen Pengolahan dan Analisis",
-        "Menyiapkan komponen sistem untuk pemeriksaan data, validasi, penghitungan estimasi, dan analisis hasil KSA.",
+        "Menyiapkan atau menggunakan kembali komponen sistem untuk pemeriksaan data, validasi, penghitungan estimasi, dan analisis hasil KSA.",
         "Komponen pengolahan dan analisis.",
         "Dokumentasi sistem dan program pengolahan.",
       ],
-
       [
         "Reuse or build dissemination components",
         "Pembangunan Komponen Diseminasi",
-        "Menyiapkan komponen penyajian hasil statistik, seperti format tabel, sistem publikasi, dan visualisasi data.",
+        "Menyiapkan komponen penyajian statistik seperti format tabel, sistem publikasi, dan visualisasi data.",
         "Komponen diseminasi statistik.",
         "Template publikasi dan dokumentasi sistem.",
       ],
-
       [
         "Configure workflows",
         "Konfigurasi Alur Kerja",
@@ -205,23 +216,20 @@ const phases = [
         "Alur kerja operasional yang terkonfigurasi.",
         "Dokumentasi konfigurasi dan diagram sistem.",
       ],
-
       [
         "Test production systems",
         "Pengujian Sistem Produksi",
-        "Menguji fungsi aplikasi, pengiriman data, integrasi sistem, serta komponen pengolahan untuk memastikan sistem berjalan sesuai rancangan.",
+        "Menguji fungsi aplikasi, pengiriman data, integrasi sistem, serta komponen pengolahan untuk memastikan kesesuaiannya dengan rancangan.",
         "Hasil pengujian teknis sistem.",
         "Dokumen pengujian dan daftar perbaikan.",
       ],
-
       [
         "Test statistical business process",
         "Pengujian Proses Bisnis Statistik",
-        "Melakukan uji coba proses bisnis ketika diperlukan, mencakup pengamatan lapangan hingga pengolahan dan analisis hasil.",
+        "Melakukan uji coba proses bisnis ketika diperlukan, mulai dari pengamatan lapangan hingga pengolahan dan analisis hasil.",
         "Hasil uji coba proses bisnis.",
         "Laporan pilot atau uji coba kegiatan.",
       ],
-
       [
         "Finalise production systems",
         "Finalisasi Sistem Produksi",
@@ -232,33 +240,28 @@ const phases = [
     ],
   },
 
-  /* PHASE 04 — COLLECT */
-
   {
     title: "Collect",
     subtitle: "Pengumpulan Data",
-    icon: "map-pinned",
+    icon: "map",
 
     description:
       "Melaksanakan pengumpulan data melalui pengamatan langsung terhadap kondisi dan fase pertumbuhan tanaman padi pada titik sampel yang telah ditetapkan.",
 
     input: "Sampel, petugas, dan aplikasi",
-
     process: "Pengamatan dan pengumpulan data",
-
     output: "Data hasil pengamatan KSA",
 
-    role: "BPS Pusat, BPS Provinsi, BPS Kabupaten/Kota, petugas dan pengawas KSA sesuai pembagian tugas.",
+    role: "BPS Pusat, BPS Provinsi, BPS Kabupaten/Kota, petugas pengamatan, dan pengawas KSA sesuai pembagian tugas.",
 
     subs: [
       [
         "Create frame and select sample",
         "Penyiapan Kerangka dan Pemilihan Sampel",
-        "Menyiapkan kerangka sampel area dan menetapkan sampel segmen serta titik pengamatan sesuai metodologi. Untuk pengamatan rutin, sampel yang telah ditetapkan dapat digunakan kembali sesuai ketentuan.",
+        "Menyiapkan kerangka sampel area dan menetapkan sampel segmen serta titik pengamatan sesuai metodologi. Pada pengamatan rutin, sampel yang telah ditetapkan dapat digunakan kembali sesuai ketentuan.",
         "Daftar dan peta sampel KSA.",
         "Daftar sampel dan peta segmen.",
       ],
-
       [
         "Set up collection",
         "Persiapan Pengumpulan Data",
@@ -266,15 +269,13 @@ const phases = [
         "Petugas dan instrumen siap digunakan.",
         "SK petugas, surat tugas, dan dokumentasi pelatihan.",
       ],
-
       [
         "Run collection",
         "Pelaksanaan Pengumpulan Data",
-        "Petugas mengunjungi titik sampel, mengidentifikasi fase pertumbuhan tanaman, mengambil foto amatan, mencatat hasil pengamatan, dan mengirimkan data melalui aplikasi. Pengawas melakukan monitoring pelaksanaan pendataan.",
+        "Petugas mengunjungi titik sampel, mengidentifikasi fase pertumbuhan tanaman padi, mengambil foto amatan, mencatat hasil pengamatan, dan mengirimkan data melalui aplikasi. Pengawas melakukan monitoring pelaksanaan pendataan.",
         "Data dan dokumentasi hasil pengamatan bulanan.",
         "Foto amatan, catatan monitoring, dan dokumentasi pengawasan yang diizinkan.",
       ],
-
       [
         "Finalise collection",
         "Finalisasi Pengumpulan Data",
@@ -285,8 +286,6 @@ const phases = [
     ],
   },
 
-  /* PHASE 05 — PROCESS */
-
   {
     title: "Process",
     subtitle: "Pengolahan Data",
@@ -296,9 +295,7 @@ const phases = [
       "Mengintegrasikan, memeriksa, membersihkan, dan mentransformasikan hasil pengamatan KSA menjadi data statistik yang siap dianalisis.",
 
     input: "Data hasil pengamatan",
-
     process: "Validasi dan pengolahan estimasi",
-
     output: "Data statistik siap dianalisis",
 
     role: "Tim pengolahan dan tim teknis statistik tanaman pangan sesuai kewenangan.",
@@ -311,31 +308,27 @@ const phases = [
         "Dataset terintegrasi.",
         "Dataset konsolidasi dan dokumentasi integrasi.",
       ],
-
       [
         "Classify and code",
         "Klasifikasi dan Pengkodean",
-        "Memastikan klasifikasi dan kode fase pengamatan, identitas wilayah, serta kategori data sesuai dengan standar yang telah ditetapkan.",
+        "Memastikan klasifikasi dan kode fase pengamatan, identitas wilayah, serta kategori data sesuai standar yang telah ditetapkan.",
         "Data dengan klasifikasi dan kode yang konsisten.",
         "Daftar kode dan pedoman klasifikasi.",
       ],
-
       [
         "Review and validate",
         "Pemeriksaan dan Validasi",
-        "Memeriksa kelengkapan, konsistensi fase tanaman, kemungkinan duplikasi, perubahan yang tidak wajar, dan kesesuaian hasil pengamatan.",
+        "Memeriksa kelengkapan, konsistensi fase tanaman, kemungkinan duplikasi, perubahan tidak wajar, dan kesesuaian hasil pengamatan.",
         "Daftar data valid dan data yang perlu ditindaklanjuti.",
         "Rekap validasi dan daftar anomali.",
       ],
-
       [
         "Edit and impute",
         "Penyuntingan dan Imputasi",
-        "Menindaklanjuti data yang bermasalah melalui koreksi atau metode penanganan data hilang sesuai pedoman. Penerapan imputasi dalam KSA perlu dikonfirmasi.",
+        "Menindaklanjuti data bermasalah melalui koreksi atau metode penanganan data hilang sesuai pedoman. Penerapan imputasi secara khusus dalam KSA masih perlu dikonfirmasi.",
         "Dataset yang telah ditindaklanjuti.",
         "Catatan koreksi dan dokumentasi imputasi jika diterapkan.",
       ],
-
       [
         "Derive new variables and units",
         "Pembentukan Variabel dan Unit Turunan",
@@ -343,7 +336,6 @@ const phases = [
         "Variabel turunan siap digunakan.",
         "Dokumentasi rumus dan spesifikasi variabel.",
       ],
-
       [
         "Calculate weights",
         "Penghitungan Pembobot",
@@ -351,7 +343,6 @@ const phases = [
         "Pembobot atau faktor estimasi.",
         "Dokumen metodologi dan formula estimasi.",
       ],
-
       [
         "Calculate aggregates",
         "Penghitungan Agregat",
@@ -359,31 +350,26 @@ const phases = [
         "Agregat estimasi statistik KSA.",
         "Tabel estimasi dan dokumentasi penghitungan.",
       ],
-
       [
         "Finalise data files",
         "Finalisasi File Data",
-        "Menyelesaikan pengolahan dan menyiapkan dataset serta tabel hasil estimasi sebagai masukan pada fase analisis.",
+        "Menyelesaikan pengolahan serta menyiapkan dataset dan tabel hasil estimasi sebagai masukan pada fase analisis.",
         "Dataset dan tabel hasil pengolahan.",
         "File hasil pengolahan dan rekap finalisasi.",
       ],
     ],
   },
 
-  /* PHASE 06 — ANALYSE */
-
   {
     title: "Analyse",
     subtitle: "Analisis Data",
-    icon: "chart-no-axes-combined",
+    icon: "chart",
 
     description:
       "Menganalisis, menginterpretasikan, dan memeriksa kewajaran hasil estimasi KSA sebelum disajikan kepada pengguna data.",
 
     input: "Hasil pengolahan dan estimasi",
-
     process: "Analisis dan validasi hasil",
-
     output: "Hasil statistik siap dirilis",
 
     role: "Tim statistik tanaman pangan dan penanggung jawab analisis sesuai kewenangan.",
@@ -396,7 +382,6 @@ const phases = [
         "Draf keluaran statistik.",
         "Draf tabel, grafik, dan bahan analisis.",
       ],
-
       [
         "Validate outputs",
         "Validasi Output",
@@ -404,7 +389,6 @@ const phases = [
         "Hasil statistik yang telah diperiksa.",
         "Tabel pembanding dan catatan validasi.",
       ],
-
       [
         "Interpret and explain outputs",
         "Interpretasi dan Penjelasan Output",
@@ -412,7 +396,6 @@ const phases = [
         "Narasi analisis dan interpretasi.",
         "Bahan pembahasan dan catatan analisis.",
       ],
-
       [
         "Apply disclosure control",
         "Pengendalian Pengungkapan Data",
@@ -420,7 +403,6 @@ const phases = [
         "Keluaran yang memenuhi ketentuan akses.",
         "Catatan pemeriksaan kerahasiaan jika diperlukan.",
       ],
-
       [
         "Finalise outputs",
         "Finalisasi Output",
@@ -431,8 +413,6 @@ const phases = [
     ],
   },
 
-  /* PHASE 07 — DISSEMINATE */
-
   {
     title: "Disseminate",
     subtitle: "Diseminasi",
@@ -442,12 +422,10 @@ const phases = [
       "Menyajikan dan menyebarluaskan hasil statistik KSA melalui produk statistik dan kanal informasi yang dapat diakses oleh pengguna.",
 
     input: "Hasil statistik tervalidasi",
-
     process: "Penyajian dan publikasi",
-
     output: "Produk statistik untuk pengguna",
 
-    role: "Tim statistik tanaman pangan dan tim diseminasi BPS sesuai kewenangan.",
+    role: "Tim statistik tanaman pangan dan tim diseminasi BPS sesuai pembagian kewenangan.",
 
     subs: [
       [
@@ -457,15 +435,13 @@ const phases = [
         "Sistem penyajian yang telah diperbarui.",
         "Tabel statistik dan dokumentasi pemutakhiran.",
       ],
-
       [
         "Produce dissemination products",
         "Penyusunan Produk Diseminasi",
-        "Menyusun produk statistik seperti Berita Resmi Statistik, publikasi luas panen dan produksi padi, tabel, dan infografis.",
+        "Menyusun produk statistik seperti Berita Resmi Statistik, publikasi luas panen dan produksi padi, tabel, serta infografis. Statistik produksi padi menggabungkan estimasi luas panen dengan informasi produktivitas.",
         "Produk diseminasi statistik.",
         "Naskah publikasi, BRS, dan infografis.",
       ],
-
       [
         "Release dissemination products",
         "Perilisan Produk Diseminasi",
@@ -473,15 +449,13 @@ const phases = [
         "Produk statistik yang telah dipublikasikan.",
         "Tautan publikasi dan dokumentasi rilis.",
       ],
-
       [
         "Promote dissemination products",
         "Promosi Produk Diseminasi",
-        "Menyampaikan informasi ketersediaan hasil statistik kepada masyarakat melalui website, media sosial, dan kegiatan komunikasi statistik.",
+        "Menyampaikan informasi mengenai ketersediaan hasil statistik kepada masyarakat melalui website, media sosial, dan kegiatan komunikasi statistik.",
         "Informasi statistik yang lebih mudah ditemukan.",
         "Konten media sosial dan dokumentasi diseminasi.",
       ],
-
       [
         "Provide user support",
         "Pelayanan Pengguna Data",
@@ -492,20 +466,16 @@ const phases = [
     ],
   },
 
-  /* PHASE 08 — EVALUATE */
-
   {
     title: "Evaluate",
     subtitle: "Evaluasi",
-    icon: "clipboard-check",
+    icon: "clipboard",
 
     description:
       "Mengevaluasi kualitas, efektivitas, kendala, dan pelaksanaan Survei KSA sebagai dasar penyempurnaan kegiatan pada periode berikutnya.",
 
     input: "Dokumentasi dan hasil kegiatan",
-
     process: "Evaluasi dan perumusan perbaikan",
-
     output: "Rencana tindak lanjut",
 
     role: "Tim pengelola KSA pada tingkat pusat, provinsi, dan kabupaten/kota sesuai kewenangan.",
@@ -514,11 +484,10 @@ const phases = [
       [
         "Gather evaluation inputs",
         "Pengumpulan Bahan Evaluasi",
-        "Mengumpulkan informasi mengenai capaian pendataan, kendala lapangan, kualitas data, performa sistem, dan masukan petugas serta pengguna.",
+        "Mengumpulkan informasi mengenai capaian pendataan, kendala lapangan, kualitas data, performa sistem, serta masukan petugas dan pengguna.",
         "Bahan dan indikator evaluasi.",
         "Rekap monitoring dan dokumentasi kendala.",
       ],
-
       [
         "Conduct evaluation",
         "Pelaksanaan Evaluasi",
@@ -526,7 +495,6 @@ const phases = [
         "Hasil evaluasi dan rekomendasi.",
         "Laporan evaluasi dan notulen pembahasan.",
       ],
-
       [
         "Agree an action plan",
         "Penyepakatan Rencana Tindak Lanjut",
@@ -538,78 +506,57 @@ const phases = [
   },
 ];
 
-/* ========================================
-   DATA ANGGOTA TIM
-
-   Tambah atau kurangi anggota sesuai
-   kebutuhan. Ganti nama, jabatan, foto.
-======================================== */
-
-/* ========================================
-   DATA ANGGOTA TIM — 11 MEMBERS
-======================================== */
-
 const teamMembers = [
   {
     name: "Nama Anggota 1",
     role: "Anggota Tim",
     photo: "assets/team-1.jpg",
   },
-
   {
     name: "Nama Anggota 2",
     role: "Anggota Tim",
     photo: "assets/team-2.jpg",
   },
-
   {
     name: "Nama Anggota 3",
     role: "Anggota Tim",
     photo: "assets/team-3.jpg",
   },
-
   {
     name: "Nama Anggota 4",
     role: "Anggota Tim",
     photo: "assets/team-4.jpg",
   },
-
   {
     name: "Nama Anggota 5",
     role: "Anggota Tim",
     photo: "assets/team-5.jpg",
   },
-
   {
     name: "Nama Anggota 6",
     role: "Anggota Tim",
     photo: "assets/team-6.jpg",
   },
-
   {
     name: "Nama Anggota 7",
     role: "Anggota Tim",
     photo: "assets/team-7.jpg",
   },
-
   {
     name: "Nama Anggota 8",
     role: "Anggota Tim",
     photo: "assets/team-8.jpg",
   },
-
   {
     name: "Nama Anggota 9",
     role: "Anggota Tim",
     photo: "assets/team-9.jpg",
   },
-
   {
     name: "Nama Anggota 10",
     role: "Anggota Tim",
     photo: "assets/team-10.jpg",
   },
-
   {
     name: "Nama Anggota 11",
     role: "Anggota Tim",
@@ -617,123 +564,135 @@ const teamMembers = [
   },
 ];
 
-/* ========================================
-   GLOBAL STATE & HELPERS
-======================================== */
-
 let activePhase = 0;
 let orbitPaused = false;
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-function refreshIcons() {
-  if (window.lucide) {
-    window.lucide.createIcons();
-  }
-}
+const mobileScreen = window.matchMedia("(max-width: 760px)");
 
 function icon(name) {
-  return `<i data-lucide="${name}"></i>`;
+  return `
+        <svg class="icon"
+             viewBox="0 0 24 24"
+             aria-hidden="true"
+             xmlns="http://www.w3.org/2000/svg">
+            ${icons[name] || icons.info}
+        </svg>
+    `;
+}
+
+function renderIcons() {
+  document.querySelectorAll("[data-icon]").forEach((element) => {
+    element.innerHTML = icon(element.dataset.icon);
+  });
 }
 
 function formatNumber(number) {
   return String(number).padStart(2, "0");
 }
 
+function escapeHTML(value) {
+  return String(value).replace(
+    /[&<>"']/g,
+    (character) =>
+      ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      })[character],
+  );
+}
+
 function scrollToElement(element) {
-  element?.scrollIntoView({
+  if (!element) return;
+
+  element.scrollIntoView({
     behavior: reducedMotion.matches ? "instant" : "smooth",
     block: "start",
   });
 }
 
-/* ========================================
-   GENERATE HERO ORBIT
-======================================== */
-
 function renderOrbit() {
-  const orbitRotor = document.getElementById("orbitRotor");
+  const rotor = document.getElementById("orbitRotor");
 
-  orbitRotor.innerHTML = phases
+  rotor.innerHTML = phases
     .map(
       (phase, index) => `
 
-        <div class="orbit-slot"
-             style="--angle:${index * 45}deg">
+            <div class="orbit-slot"
+                 style="--angle:${index * 45}deg">
 
-            <div class="orbit-counter">
+                <div class="orbit-counter">
 
-                <button
-                    class="orbit-node"
-                    data-orbit-phase="${index}"
-                    aria-label="Jelajahi fase ${index + 1}: ${phase.title}">
+                    <button
+                        class="orbit-node"
+                        type="button"
+                        data-orbit-phase="${index}"
+                        aria-label="Jelajahi fase ${index + 1}: ${phase.title}">
 
-                    ${icon(phase.icon)}
+                        ${icon(phase.icon)}
 
-                    <strong>
-                        ${formatNumber(index + 1)}
-                    </strong>
+                        <strong>
+                            ${formatNumber(index + 1)}
+                        </strong>
 
-                    <span>${phase.title}</span>
+                        <span>
+                            ${phase.title}
+                        </span>
 
-                </button>
+                    </button>
+
+                </div>
 
             </div>
 
-        </div>
-
-    `,
+        `,
     )
     .join("");
 
-  orbitRotor.querySelectorAll("[data-orbit-phase]").forEach((button) => {
+  rotor.querySelectorAll("[data-orbit-phase]").forEach((button) => {
     button.addEventListener("click", () => {
-      const index = Number(button.dataset.orbitPhase);
-
-      selectPhase(index, true);
+      selectPhase(Number(button.dataset.orbitPhase), true);
     });
   });
 }
-
-/* ========================================
-   ORBIT PAUSE / PLAY
-======================================== */
 
 function initOrbitControl() {
   const stage = document.getElementById("orbitStage");
 
   const control = document.getElementById("orbitControl");
 
-  if (reducedMotion.matches) {
-    stage.classList.add("paused");
-    control.hidden = true;
-    return;
+  function updateOrbit() {
+    stage.classList.toggle("paused", orbitPaused || reducedMotion.matches);
+
+    control.hidden = reducedMotion.matches;
+
+    control.setAttribute("aria-pressed", String(orbitPaused));
+
+    control.innerHTML = orbitPaused
+      ? `
+                ${icon("play")}
+                <span>Putar animasi</span>
+              `
+      : `
+                ${icon("pause")}
+                <span>Jeda animasi</span>
+              `;
   }
 
   control.addEventListener("click", () => {
     orbitPaused = !orbitPaused;
 
-    stage.classList.toggle("paused", orbitPaused);
-
-    control.setAttribute("aria-pressed", String(orbitPaused));
-
-    control.innerHTML = orbitPaused
-      ? `${icon("play")}
-               <span>Putar animasi</span>`
-      : `${icon("pause")}
-               <span>Jeda animasi</span>`;
-
-    refreshIcons();
+    updateOrbit();
   });
+
+  reducedMotion.addEventListener("change", updateOrbit);
+
+  updateOrbit();
 }
-
-/* ========================================
-   GENERATE SIDEBAR PHASE NAVIGATION
-======================================== */
-
-/* ========================================
-   RESPONSIVE PHASE NAVIGATION
-======================================== */
 
 function renderPhaseCards() {
   const phaseGrid = document.getElementById("phaseGrid");
@@ -742,104 +701,72 @@ function renderPhaseCards() {
     .map(
       (phase, index) => `
 
-        <button
+            <button
 
-            type="button"
+                type="button"
 
-            class="phase-card
-            ${activePhase === index ? "active" : ""}"
+                class="phase-card ${activePhase === index ? "active" : ""}"
 
-            data-phase="${index}"
+                data-phase="${index}"
 
-            aria-label="Fase ${index + 1}: ${phase.title}"
+                aria-label="Fase ${index + 1}: ${phase.title}"
 
-            aria-pressed="${activePhase === index}"
+                aria-pressed="${activePhase === index}"
 
-            aria-controls="phaseDetail"
+                aria-controls="phaseDetail"
 
-            title="${phase.title}">
+                title="${phase.title}">
 
-            <!-- Phase Icon -->
+                <div class="phase-icon">
 
-            <div class="phase-icon">
+                    ${icon(phase.icon)}
 
-                ${icon(phase.icon)}
+                </div>
 
-            </div>
+                <div class="phase-card-info">
 
-            <!-- Desktop Label -->
+                    <strong>
+                        ${formatNumber(index + 1)}.
+                        ${phase.title}
+                    </strong>
 
-            <div class="phase-card-info">
+                    <small>
+                        ${phase.subs.length} Subproses
+                    </small>
 
-                <strong>
+                </div>
 
-                    ${formatNumber(index + 1)}.
-                    ${phase.title}
+                <span class="mobile-phase-label">
 
-                </strong>
+                    Fase ${index + 1}
 
-                <small>
+                </span>
 
-                    ${phase.subs.length}
-                    Subproses
+                <span class="phase-indicator">
 
-                </small>
+                    › 
 
-            </div>
+                </span>
 
-            <!-- Mobile Label -->
+            </button>
 
-            <span class="mobile-phase-label">
-
-                Fase ${index + 1}
-
-            </span>
-
-            <!-- Desktop Indicator -->
-
-            <div class="phase-indicator">
-
-                ${icon("chevron-right")}
-
-            </div>
-
-        </button>
-
-    `,
+        `,
     )
     .join("");
 
-  /* Phase Selection */
-
   phaseGrid.querySelectorAll("[data-phase]").forEach((button) => {
     button.addEventListener("click", () => {
-      selectPhase(
-        Number(button.dataset.phase),
-
-        true,
-      );
+      selectPhase(Number(button.dataset.phase), true);
     });
   });
-
-  refreshIcons();
 }
 
-/* ========================================
-   CHANGE ACTIVE PHASE
-======================================== */
-
 function selectPhase(index, shouldScroll = false) {
-  /* Validate Phase */
-
   if (!Number.isInteger(index) || index < 0 || index >= phases.length) {
     return;
   }
 
-  /* Update Active Phase */
-
   activePhase = index;
-
-  /* Update Phase Navigation */
 
   document.querySelectorAll(".phase-card[data-phase]").forEach((card) => {
     const isActive = Number(card.dataset.phase) === index;
@@ -849,33 +776,16 @@ function selectPhase(index, shouldScroll = false) {
     card.setAttribute("aria-pressed", String(isActive));
   });
 
-  /* Update Mobile Counter */
-
   const mobileCounter = document.getElementById("mobilePhaseCounter");
 
-  if (mobileCounter) {
-    mobileCounter.textContent = `${index + 1} / ${phases.length}`;
-  }
-
-  /* Render Selected Phase */
+  mobileCounter.textContent = `${index + 1} / ${phases.length}`;
 
   renderPhaseDetail();
 
-  /* Automatically Return to
-       Beginning of Selected Phase */
-
   if (shouldScroll) {
-    const explorerLayout = document.getElementById("explorerLayout");
-
-    if (explorerLayout) {
-      scrollToElement(explorerLayout);
-    }
+    scrollToElement(document.getElementById("explorerLayout"));
   }
 }
-
-/* ========================================
-   GENERATE PHASE DETAIL
-======================================== */
 
 function renderPhaseDetail() {
   const phase = phases[activePhase];
@@ -886,63 +796,70 @@ function renderPhaseDetail() {
     .map(
       (sub, index) => `
 
-        <details class="accordion-item"
-                 ${index === 0 ? "open" : ""}>
+            <details
+                class="accordion-item"
+                ${index === 0 ? "open" : ""}>
 
-            <summary>
+                <summary>
 
-                <div class="sub-number">
-                    ${activePhase + 1}.${index + 1}
-                </div>
+                    <span class="sub-number">
 
-                <div class="sub-title">
+                        ${activePhase + 1}.${index + 1}
 
-                    <strong>${sub[0]}</strong>
+                    </span>
 
-                    <small>${sub[1]}</small>
+                    <span class="sub-title">
 
-                </div>
+                        <strong>${sub[0]}</strong>
 
-                <i data-lucide="chevron-down"
-                   class="accordion-chevron"></i>
+                        <small>${sub[1]}</small>
 
-            </summary>
+                    </span>
 
-            <div class="accordion-content">
+                    <span class="accordion-chevron"
+                          aria-hidden="true">
 
-                <h4>Implementasi dalam Survei KSA</h4>
+                        ⌄
 
-                <p>${sub[2]}</p>
+                    </span>
 
-                <div class="sub-info-grid">
+                </summary>
 
-                    <div class="sub-info">
+                <div class="accordion-content">
 
-                        ${icon("package-check")}
+                    <h4>Implementasi dalam Survei KSA</h4>
 
-                        <strong>Output</strong>
+                    <p>${sub[2]}</p>
 
-                        <p>${sub[3]}</p>
+                    <div class="sub-info-grid">
+
+                        <div class="sub-info">
+
+                            ${icon("file")}
+
+                            <strong>Output</strong>
+
+                            <p>${sub[3]}</p>
+
+                        </div>
+
+                        <div class="sub-info">
+
+                            ${icon("folder")}
+
+                            <strong>Bukti Dukung Potensial</strong>
+
+                            <p>${sub[4]}</p>
+
+                        </div>
 
                     </div>
 
-                    <div class="sub-info">
-
-                        ${icon("folder-open")}
-
-                        <strong>Bukti Dukung Potensial</strong>
-
-                        <p>${sub[4]}</p>
-
-                    </div>
-
                 </div>
 
-            </div>
+            </details>
 
-        </details>
-
-    `,
+        `,
     )
     .join("");
 
@@ -961,7 +878,10 @@ function renderPhaseDetail() {
                 <div class="phase-banner-text">
 
                     <small>
+
                         PHASE ${formatNumber(activePhase + 1)}
+                        / ${formatNumber(phases.length)}
+
                     </small>
 
                     <h3>${phase.title}</h3>
@@ -970,7 +890,8 @@ function renderPhaseDetail() {
 
                 </div>
 
-                <span class="phase-watermark">
+                <span class="phase-watermark"
+                      aria-hidden="true">
 
                     ${formatNumber(activePhase + 1)}
 
@@ -986,13 +907,11 @@ function renderPhaseDetail() {
 
                 </p>
 
-                <!-- Input - Process - Output -->
-
                 <div class="ipo-grid">
 
                     <div class="ipo-box">
 
-                        ${icon("folder-input")}
+                        ${icon("folder")}
 
                         <small>INPUT</small>
 
@@ -1000,8 +919,12 @@ function renderPhaseDetail() {
 
                     </div>
 
-                    <i data-lucide="arrow-right"
-                       class="ipo-arrow"></i>
+                    <span class="ipo-arrow"
+                          aria-hidden="true">
+
+                        →
+
+                    </span>
 
                     <div class="ipo-box process">
 
@@ -1013,12 +936,16 @@ function renderPhaseDetail() {
 
                     </div>
 
-                    <i data-lucide="arrow-right"
-                       class="ipo-arrow"></i>
+                    <span class="ipo-arrow"
+                          aria-hidden="true">
+
+                        →
+
+                    </span>
 
                     <div class="ipo-box">
 
-                        ${icon("file-check-2")}
+                        ${icon("file")}
 
                         <small>OUTPUT</small>
 
@@ -1028,14 +955,14 @@ function renderPhaseDetail() {
 
                 </div>
 
-                <!-- Subproses -->
-
                 <div class="subprocess-heading">
 
                     <h3>Eksplorasi Subproses</h3>
 
                     <span>
+
                         ${phase.subs.length} Subproses
+
                     </span>
 
                 </div>
@@ -1046,10 +973,7 @@ function renderPhaseDetail() {
 
                 </div>
 
-                <!-- Pelaksana -->
-
-                <div class="sub-info"
-                     style="margin-top:20px">
+                <div class="sub-info phase-role">
 
                     ${icon("users")}
 
@@ -1064,23 +988,26 @@ function renderPhaseDetail() {
                     ${icon("info")}
 
                     <span>
+
                         Pemetaan awal berdasarkan GSBPM 5.2
-                        dan referensi publik BPS.
-                        Aktivitas, pembagian kewenangan, dan
-                        bukti dukung perlu divalidasi terhadap
-                        pedoman operasional KSA.
+                        dan referensi publik BPS. Implementasi,
+                        pembagian kewenangan, dan bukti dukung
+                        perlu divalidasi terhadap pedoman
+                        operasional KSA. Tidak semua subproses
+                        harus dilaksanakan kembali setiap bulan.
+
                     </span>
 
                 </div>
 
-                <!-- Navigation -->
-
                 <div class="phase-navigation">
 
-                    <button id="prevPhase"
+                    <button
+                        type="button"
+                        id="prevPhase"
                         ${activePhase === 0 ? "disabled" : ""}>
 
-                        ${icon("arrow-left")}
+                        <span>←</span>
 
                         ${
                           activePhase > 0
@@ -1090,7 +1017,9 @@ function renderPhaseDetail() {
 
                     </button>
 
-                    <button id="nextPhase"
+                    <button
+                        type="button"
+                        id="nextPhase"
                         ${activePhase === phases.length - 1 ? "disabled" : ""}>
 
                         ${
@@ -1099,7 +1028,7 @@ function renderPhaseDetail() {
                             : "Selesai"
                         }
 
-                        ${icon("arrow-right")}
+                        <span>→</span>
 
                     </button>
 
@@ -1120,71 +1049,125 @@ function renderPhaseDetail() {
   });
 
   initAccordion();
-
-  refreshIcons();
 }
 
-/* ========================================
-   ACCORDION INTERACTION
-======================================== */
-
 function initAccordion() {
-  const accordions = document.querySelectorAll(".accordion-item");
+  const accordions = Array.from(document.querySelectorAll(".accordion-item"));
 
   accordions.forEach((item) => {
-    item.addEventListener("toggle", () => {
-      if (!item.open) return;
+    item.querySelector("summary").addEventListener("click", () => {
+      const willOpen = !item.open;
 
-      accordions.forEach((other) => {
-        if (other !== item) {
-          other.removeAttribute("open");
-        }
+      if (!willOpen) return;
+
+      requestAnimationFrame(() => {
+        if (!item.open) return;
+
+        accordions.forEach((other) => {
+          if (other !== item) {
+            other.open = false;
+          }
+        });
+
+        requestAnimationFrame(() => {
+          const navbar = document.getElementById("navbar");
+
+          const sidebar = document.getElementById("phaseSidebar");
+
+          const navbarBottom = navbar.getBoundingClientRect().bottom;
+
+          const sidebarPosition = getComputedStyle(sidebar).position;
+
+          const compactNavigation =
+            window.innerWidth <= 960 && sidebarPosition === "sticky";
+
+          const visibleTop = compactNavigation
+            ? Math.max(navbarBottom, sidebar.getBoundingClientRect().bottom) +
+              12
+            : navbarBottom + 12;
+
+          const itemTop = item.getBoundingClientRect().top;
+
+          if (itemTop < visibleTop) {
+            window.scrollBy({
+              top: itemTop - visibleTop,
+
+              behavior: reducedMotion.matches ? "instant" : "smooth",
+            });
+          }
+        });
       });
     });
   });
 }
-
-/* ========================================
-   GENERATE TEAM SECTION
-======================================== */
 
 function renderTeam() {
   const teamGrid = document.getElementById("teamGrid");
 
   teamGrid.innerHTML = teamMembers
     .map(
-      (member) => `
+      (member, index) => `
 
-        <article class="team-card reveal">
+            <article class="team-card reveal">
 
-            <div class="team-photo">
+                <div class="team-photo">
 
-                <img
-                    src="${member.photo}"
-                    alt="${member.name}"
-                    loading="lazy"
-                    onerror="this.hidden=true">
+                    <span class="team-number">
 
-                <div class="team-placeholder">
-                    ${icon("user-round")}
+                        ${formatNumber(index + 1)}
+
+                    </span>
+
+                    <img
+
+                        src="${escapeHTML(member.photo)}"
+
+                        alt="${escapeHTML(member.name)}"
+
+                        loading="lazy"
+
+                        decoding="async"
+
+                    >
+
+                    <div class="team-placeholder">
+
+                        ${icon("user")}
+
+                    </div>
+
                 </div>
 
-            </div>
+                <h3>
 
-            <h3>${member.name}</h3>
+                    ${escapeHTML(member.name)}
 
-            <p>${member.role}</p>
+                </h3>
 
-        </article>
+                <p>
 
-    `,
+                    ${escapeHTML(member.role)}
+
+                </p>
+
+            </article>
+
+        `,
     )
     .join("");
-}
 
-/* ========================================
-   NAVBAR & MOBILE MENU
-======================================== */
+  teamGrid.querySelectorAll("img").forEach((image) => {
+    function handleError() {
+      image.hidden = true;
+    }
+
+    image.addEventListener("error", handleError);
+
+    if (image.complete && image.naturalWidth === 0) {
+      handleError();
+    }
+  });
+}
 
 function initNavbar() {
   const navbar = document.getElementById("navbar");
@@ -1193,74 +1176,144 @@ function initNavbar() {
 
   const toggle = document.getElementById("menuToggle");
 
+  const main = document.querySelector("main");
+
+  const footer = document.querySelector("footer");
+
+  const brand = navbar.querySelector(".brand");
+
   function updateNavbar() {
     navbar.classList.toggle("scrolled", window.scrollY > 30);
   }
 
   function openMenu() {
+    if (!mobileScreen.matches) return;
+
     menu.classList.add("open");
+
+    menu.scrollTop = 0;
+
     navbar.classList.add("menu-open");
-    document.body.style.overflow = "hidden";
+
+    document.body.classList.add("menu-locked");
+
+    main.inert = true;
+
+    footer.inert = true;
 
     toggle.setAttribute("aria-expanded", "true");
+
     toggle.setAttribute("aria-label", "Tutup menu");
-    toggle.innerHTML = icon("x");
-    refreshIcons();
   }
 
-  function closeMenu() {
+  function closeMenu(returnFocus = false) {
     menu.classList.remove("open");
+
     navbar.classList.remove("menu-open");
-    document.body.style.overflow = "";
+
+    document.body.classList.remove("menu-locked");
+
+    main.inert = false;
+
+    footer.inert = false;
 
     toggle.setAttribute("aria-expanded", "false");
+
     toggle.setAttribute("aria-label", "Buka menu");
-    toggle.innerHTML = icon("menu");
-    refreshIcons();
+
+    if (returnFocus && mobileScreen.matches) {
+      toggle.focus();
+    }
   }
 
   toggle.addEventListener("click", () => {
     if (menu.classList.contains("open")) {
-      closeMenu();
+      closeMenu(true);
     } else {
       openMenu();
     }
   });
 
   menu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMenu);
+    link.addEventListener("click", () => {
+      closeMenu(true);
+    });
+  });
+
+  brand.addEventListener("click", () => {
+    closeMenu();
   });
 
   document.addEventListener("keydown", (event) => {
+    if (!menu.classList.contains("open")) {
+      return;
+    }
+
     if (event.key === "Escape") {
+      closeMenu(true);
+    }
+
+    if (event.key === "Tab") {
+      const focusable = [brand, ...menu.querySelectorAll("a"), toggle];
+
+      const first = focusable[0];
+
+      const last = focusable[focusable.length - 1];
+
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+
+        first.focus();
+      }
+    }
+  });
+
+  mobileScreen.addEventListener("change", (event) => {
+    if (!event.matches) {
       closeMenu();
     }
   });
 
-  window.addEventListener("scroll", updateNavbar, { passive: true });
+  window.addEventListener(
+    "scroll",
+
+    updateNavbar,
+
+    { passive: true },
+  );
 
   updateNavbar();
 }
 
-/* ========================================
-   ACTIVE NAVIGATION ON SCROLL
-======================================== */
-
 function initActiveNavigation() {
-  const links = document.querySelectorAll(".nav-link");
+  const links = Array.from(document.querySelectorAll(".nav-link"));
 
-  const sections = Array.from(links)
+  const sections = links
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
+
+  let scheduled = false;
 
   function updateActiveLink() {
     let currentSection = "beranda";
 
+    const navbarHeight = document.getElementById("navbar").offsetHeight;
+
     sections.forEach((section) => {
-      if (section.getBoundingClientRect().top <= 180) {
+      if (section.getBoundingClientRect().top <= navbarHeight + 65) {
         currentSection = section.id;
       }
     });
+
+    const documentHeight = document.documentElement.scrollHeight;
+
+    if (window.scrollY + window.innerHeight >= documentHeight - 10) {
+      currentSection = "team";
+    }
 
     links.forEach((link) => {
       const isActive = link.getAttribute("href") === `#${currentSection}`;
@@ -1273,16 +1326,24 @@ function initActiveNavigation() {
         link.removeAttribute("aria-current");
       }
     });
+
+    scheduled = false;
   }
 
-  window.addEventListener("scroll", updateActiveLink, { passive: true });
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!scheduled) {
+        scheduled = true;
+
+        requestAnimationFrame(updateActiveLink);
+      }
+    },
+    { passive: true },
+  );
 
   updateActiveLink();
 }
-
-/* ========================================
-   SCROLL REVEAL
-======================================== */
 
 function initScrollReveal() {
   const elements = document.querySelectorAll(".reveal");
@@ -1307,7 +1368,7 @@ function initScrollReveal() {
     },
 
     {
-      threshold: 0.1,
+      threshold: 0.08,
     },
   );
 
@@ -1318,43 +1379,32 @@ function initScrollReveal() {
   document.documentElement.classList.add("js");
 }
 
-/* ========================================
-   INITIALIZE WEBSITE
-======================================== */
-
 document.addEventListener("DOMContentLoaded", () => {
-  // Render animated orbit
+  renderIcons();
+
   renderOrbit();
 
-  // Enable orbit controls
   initOrbitControl();
 
-  // Render phase cards
   renderPhaseCards();
 
-  // Render default phase
   renderPhaseDetail();
 
-  // Render team members
   renderTeam();
 
-  // Navbar interaction
   initNavbar();
 
-  // Active navigation
   initActiveNavigation();
 
-  // Scroll animation
   initScrollReveal();
 
-  // Calculate total subprocesses
-  const total = phases.reduce((sum, phase) => sum + phase.subs.length, 0);
+  const subprocessCount = phases.reduce(
+    (total, phase) => total + phase.subs.length,
 
-  document.getElementById("subprocessCount").textContent = total;
+    0,
+  );
 
-  // Update footer year
+  document.getElementById("subprocessCount").textContent = subprocessCount;
+
   document.getElementById("year").textContent = new Date().getFullYear();
-
-  // Generate Lucide icons
-  refreshIcons();
 });
