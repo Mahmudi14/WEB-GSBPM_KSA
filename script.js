@@ -510,57 +510,57 @@ const teamMembers = [
   {
     name: "Mudi",
     role: "Anggota Tim",
-    photo: "assets/team-1.jpg",
+    photo: "assets/team/team-1.jpg",
   },
   {
     name: "Masdar",
     role: "Anggota Tim",
-    photo: "assets/team-2.jpg",
+    photo: "assets/team/team-2.jpg",
   },
   {
     name: "Montoya",
     role: "Anggota Tim",
-    photo: "assets/team-3.jpg",
+    photo: "assets/team/team-3.jpg",
   },
   {
     name: "Mita",
     role: "Anggota Tim",
-    photo: "assets/team-4.jpg",
+    photo: "assets/team/team-4.jpg",
   },
   {
     name: "Anhar",
     role: "Anggota Tim",
-    photo: "assets/team-5.jpg",
+    photo: "assets/team/team-5.jpg",
   },
   {
     name: "Kevin",
     role: "Anggota Tim",
-    photo: "assets/team-6.jpg",
+    photo: "assets/team/team-6.jpg",
   },
   {
     name: "Dolin",
     role: "Anggota Tim",
-    photo: "assets/team-7.jpg",
+    photo: "assets/team/team-7.jpg",
   },
   {
     name: "Yuyun",
     role: "Anggota Tim",
-    photo: "assets/team-8.jpg",
+    photo: "assets/team/team-8.jpg",
   },
   {
     name: "Fadhil",
     role: "Anggota Tim",
-    photo: "assets/team-9.jpg",
+    photo: "assets/team/team-9.jpg",
   },
   {
     name: "Tasya",
     role: "Anggota Tim",
-    photo: "assets/team-10.jpg",
+    photo: "assets/team/team-10.jpg",
   },
   {
     name: "Nurul",
     role: "Anggota Tim",
-    photo: "assets/team-11.jpg",
+    photo: "assets/team/team-11.jpg",
   },
 ];
 
