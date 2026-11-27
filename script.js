@@ -1197,17 +1197,25 @@ function initNavbar() {
     navbar.classList.toggle("scrolled", window.scrollY > 30);
   }
 
+  function openMenu() {
+    menu.classList.add("open");
+    navbar.classList.add("menu-open");
+    document.body.style.overflow = "hidden";
+
+    toggle.setAttribute("aria-expanded", "true");
+    toggle.setAttribute("aria-label", "Tutup menu");
+    toggle.innerHTML = icon("x");
+    refreshIcons();
+  }
+
   function closeMenu() {
     menu.classList.remove("open");
-
     navbar.classList.remove("menu-open");
+    document.body.style.overflow = "";
 
     toggle.setAttribute("aria-expanded", "false");
-
     toggle.setAttribute("aria-label", "Buka menu");
-
     toggle.innerHTML = icon("menu");
-
     refreshIcons();
   }
 
@@ -1215,17 +1223,7 @@ function initNavbar() {
     if (menu.classList.contains("open")) {
       closeMenu();
     } else {
-      menu.classList.add("open");
-
-      navbar.classList.add("menu-open");
-
-      toggle.setAttribute("aria-expanded", "true");
-
-      toggle.setAttribute("aria-label", "Tutup menu");
-
-      toggle.innerHTML = icon("x");
-
-      refreshIcons();
+      openMenu();
     }
   });
 
