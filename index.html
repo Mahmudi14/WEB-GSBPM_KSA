@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Eksplorasi proses bisnis Survei Kerangka Sampel Area berdasarkan GSBPM."
+    />
+
+    <meta name="theme-color" content="#092b28" />
+
+    <title>GSBPM — Survei Kerangka Sampel Area</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <header class="navbar" id="navbar">
+      <div class="container nav-wrapper">
+        <a href="#beranda" class="brand">
+          <div class="brand-text">
+            <strong>GSBPM<span>.</span>KSA</strong>
+            <small>BPS Provinsi Sulawesi Barat</small>
+          </div>
+        </a>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+          <a href="#beranda" class="nav-link active">Beranda</a>
+          <a href="#gsbpm" class="nav-link">GSBPM</a>
+          <a href="#ksa" class="nav-link">Survei KSA</a>
+          <a href="#eksplorasi" class="nav-link">Eksplorasi</a>
+          <a href="#team" class="nav-link">Tim</a>
+        </nav>
+
+        <a href="#eksplorasi" class="nav-cta">
+          Jelajahi
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="beranda">
+      <div class="hero-grid"></div>
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+
+      <div class="container hero-content">
+        <div class="hero-label">
+          <span class="status-dot"></span>
+          STATISTICAL BUSINESS PROCESS
+        </div>
+
+        <!-- Animated Orbit -->
+
+        <div class="orbit-stage" id="orbitStage">
+          <div class="orbit-ring ring-outer"></div>
+          <div class="orbit-ring ring-main"></div>
+          <div class="orbit-ring ring-inner"></div>
+
+          <div class="orbit-center">
+            <div class="center-icon">
+              <i data-lucide="workflow"></i>
+            </div>
+
+            <h1>GSBPM</h1>
+
+            <p>Generic Statistical<br />Business Process Model</p>
+          </div>
+
+          <div class="orbit-rotor" id="orbitRotor">
+            <!-- Delapan fase dibuat melalui JavaScript -->
+          </div>
+        </div>
+
+        <button class="orbit-control" id="orbitControl" aria-pressed="false">
+          <i data-lucide="pause"></i>
+          <span>Jeda animasi</span>
+        </button>
+
+        <div class="hero-heading">
+          <h2>
+            Dari Lahan Pertanian<br />
+            <span>Menjadi Data Statistik.</span>
+          </h2>
+
+          <p>
+            Menelusuri proses bisnis Survei Kerangka Sampel Area melalui
+            pendekatan Generic Statistical Business Process Model.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#gsbpm" class="btn btn-primary">
+              Mulai Eksplorasi
+              <i data-lucide="arrow-down-right"></i>
+            </a>
+
+            <a href="#eksplorasi" class="btn btn-outline">
+              Lihat 8 Fase
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <a
+          href="#gsbpm"
+          class="scroll-indicator"
+          aria-label="Gulir ke bagian GSBPM"
+        >
+          <span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PENGENALAN GSBPM -->
+
+    <section class="section" id="gsbpm">
+      <div class="container two-column">
+        <div class="section-content reveal">
+          <div class="eyebrow">
+            <span>01</span>
+            MENGENAL GSBPM
+          </div>
+
+          <h2 class="section-title">
+            Satu Kerangka,<br />
+            <span>Proses yang Terstandar.</span>
+          </h2>
+
+          <p class="lead">
+            Apa itu Generic Statistical Business Process Model?
+          </p>
+
+          <p>
+            Generic Statistical Business Process Model (GSBPM) merupakan
+            kerangka standar yang dikembangkan oleh United Nations Economic
+            Commission for Europe (UNECE) untuk menggambarkan proses
+            penyelenggaraan kegiatan statistik.
+          </p>
+
+          <p>
+            GSBPM membantu organisasi statistik dalam merencanakan,
+            melaksanakan, mendokumentasikan, dan mengevaluasi proses bisnis
+            secara sistematis untuk mendukung kualitas statistik yang
+            dihasilkan.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              Standardisasi proses bisnis statistik
+            </div>
+
+            <div class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              Peningkatan kualitas statistik
+            </div>
+
+            <div class="feature-item">
+              <i data-lucide="check-circle-2"></i>
+              Efisiensi dan perbaikan berkelanjutan
+            </div>
+          </div>
+        </div>
+
+        <div class="gsbpm-visual reveal">
+          <div class="visual-grid"></div>
+
+          <div class="visual-caption">
+            <i data-lucide="workflow"></i>
+            GSBPM Framework
+          </div>
+
+          <svg
+            class="cycle-diagram"
+            viewBox="0 0 320 320"
+            role="img"
+            aria-label="Delapan fase GSBPM"
+          >
+            <circle
+              cx="160"
+              cy="160"
+              r="145"
+              fill="none"
+              stroke="#a7c5b5"
+              stroke-dasharray="3 7"
+              opacity=".6"
+            />
+
+            <g fill="none" stroke-width="36" stroke-linecap="round">
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#21634e"
+                stroke-dasharray="76 628"
+                transform="rotate(-90 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#34836a"
+                stroke-dasharray="76 628"
+                transform="rotate(-45 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#4d9976"
+                stroke-dasharray="76 628"
+                transform="rotate(0 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#74ab72"
+                stroke-dasharray="76 628"
+                transform="rotate(45 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#8ca856"
+                stroke-dasharray="76 628"
+                transform="rotate(90 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#487f86"
+                stroke-dasharray="76 628"
+                transform="rotate(135 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#386985"
+                stroke-dasharray="76 628"
+                transform="rotate(180 160 160)"
+              />
+
+              <circle
+                cx="160"
+                cy="160"
+                r="112"
+                stroke="#244c61"
+                stroke-dasharray="76 628"
+                transform="rotate(225 160 160)"
+              />
+            </g>
+
+            <text
+              x="160"
+              y="155"
+              text-anchor="middle"
+              fill="#173f35"
+              font-size="32"
+              font-weight="800"
+            >
+              GSBPM
+            </text>
+
+            <text
+              x="160"
+              y="180"
+              text-anchor="middle"
+              fill="#648076"
+              font-size="13"
+            >
+              Statistical Process
+            </text>
+          </svg>
+
+          <div class="visual-bottom">
+            <span>Standardized</span>
+            <span>Systematic</span>
+            <span>Quality-oriented</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENGENALAN KSA -->
+
+    <section class="section ksa-section" id="ksa">
+      <div class="container two-column">
+        <div class="ksa-visual reveal">
+          <div class="ksa-photo"></div>
+          <div class="ksa-photo-overlay"></div>
+
+          <div class="sample-grid">
+            <span></span><span></span><span></span> <span></span><span></span
+            ><span></span> <span></span><span></span><span></span>
+          </div>
+
+          <div class="photo-caption">
+            <i data-lucide="map-pinned"></i>
+            <div>
+              <strong>Area-Based Sampling</strong>
+              <small>Ilustrasi kerangka sampel area</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-content reveal">
+          <div class="eyebrow">
+            <span>02</span>
+            MENGENAL SURVEI KSA
+          </div>
+
+          <h2 class="section-title">
+            Mengenal Kerangka<br />
+            <span>Sampel Area.</span>
+          </h2>
+
+          <p>
+            Survei Kerangka Sampel Area (KSA) merupakan kegiatan statistik
+            pertanian yang menggunakan pendekatan sampel berbasis area,
+            teknologi geospasial, dan pengamatan langsung di lapangan.
+          </p>
+
+          <p>
+            Pada KSA Padi, petugas melakukan pengamatan secara berkala terhadap
+            kondisi dan fase pertumbuhan tanaman padi pada titik sampel yang
+            telah ditentukan untuk menghasilkan estimasi luas fase tanaman,
+            termasuk luas panen.
+          </p>
+
+          <div class="ksa-features">
+            <div class="mini-feature">
+              <i data-lucide="satellite"></i>
+              <strong>Geospasial</strong>
+              <small>Berbasis lokasi</small>
+            </div>
+
+            <div class="mini-feature">
+              <i data-lucide="map-pinned"></i>
+              <strong>Sampel Area</strong>
+              <small>Segmen pengamatan</small>
+            </div>
+
+            <div class="mini-feature">
+              <i data-lucide="calendar-days"></i>
+              <strong>Bulanan</strong>
+              <small>Pengamatan berkala</small>
+            </div>
+
+            <div class="mini-feature">
+              <i data-lucide="chart-no-axes-combined"></i>
+              <strong>Luas Panen</strong>
+              <small>Estimasi statistik</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EKSPLORASI FASE -->
+
+    <section class="section explorer-section" id="eksplorasi">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow centered">
+            <span>03</span>
+            PROCESS EXPLORER
+          </div>
+
+          <h2 class="section-title">
+            Jelajahi Proses Bisnis<br />
+            <span>Survei KSA.</span>
+          </h2>
+
+          <p>
+            Pilih fase untuk mengetahui bagaimana setiap tahapan GSBPM
+            diterapkan dalam penyelenggaraan Survei Kerangka Sampel Area.
+          </p>
+        </div>
+
+        <div class="stat-strip reveal">
+          <div class="stat-item">
+            <strong>08<span>.</span></strong>
+            <span>Fase Utama</span>
+          </div>
+
+          <div class="stat-item">
+            <strong id="subprocessCount">44</strong>
+            <span>Subproses</span>
+          </div>
+
+          <div class="stat-item">
+            <strong>5.2</strong>
+            <span>Versi GSBPM</span>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE EXPLORER -->
+
+        <div class="explorer-layout" id="explorerLayout">
+          <!-- SIDEBAR NAVIGATION -->
+
+          <aside class="phase-sidebar">
+            <div class="sidebar-heading">
+              <span class="sidebar-label"> PROCESS NAVIGATION </span>
+
+              <h3>Fase GSBPM</h3>
+
+              <p>Pilih fase yang ingin dipelajari.</p>
+            </div>
+
+            <!-- Responsive Phase Navigation -->
+
+            <div class="mobile-explorer-heading">
+              <span>PILIH FASE GSBPM</span>
+
+              <span id="mobilePhaseCounter">1 / 8</span>
+            </div>
+
+            <div class="phase-grid" id="phaseGrid"></div>
+          </aside>
+
+          <!-- MAIN CONTENT -->
+
+          <div class="explorer-main">
+            <div class="phase-detail" id="phaseDetail" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <noscript>
+          Aktifkan JavaScript untuk menjelajahi seluruh fase dan subproses.
+        </noscript>
+      </div>
+    </section>
+
+    <!-- REFERENSI -->
+
+    <section class="section references-section" id="referensi">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow centered">
+            <span>04</span>
+            REFERENCES
+          </div>
+
+          <h2 class="section-title">Sumber dan <span>Referensi.</span></h2>
+
+          <p>Rujukan dalam penyusunan pemetaan proses bisnis Survei KSA.</p>
+        </div>
+
+        <div class="reference-grid">
+          <a
+            class="reference-card reveal"
+            href="https://unece.github.io/GSBPM-5.2/"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="reference-icon">
+              <i data-lucide="book-open"></i>
+            </div>
+
+            <small>UNECE</small>
+
+            <h3>GSBPM Version 5.2</h3>
+
+            <p>Dokumentasi resmi kerangka proses bisnis statistik.</p>
+
+            <span class="text-link">
+              Buka referensi
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </a>
+
+          <a
+            class="reference-card reveal"
+            href="https://sirusa.bps.go.id/metadata/kegiatan/1cad687b-a49e-1b1d-9ab9-9fc2e97fc05f"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="reference-icon">
+              <i data-lucide="database"></i>
+            </div>
+
+            <small>BADAN PUSAT STATISTIK</small>
+
+            <h3>Metadata Survei KSA</h3>
+
+            <p>
+              Informasi kegiatan, konsep, variabel, dan metodologi statistik.
+            </p>
+
+            <span class="text-link">
+              Buka referensi
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </a>
+
+          <a
+            class="reference-card reveal"
+            href="https://sulbar.bps.go.id/"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="reference-icon">
+              <i data-lucide="file-chart-column"></i>
+            </div>
+
+            <small>BPS SULAWESI BARAT</small>
+
+            <h3>Publikasi Statistik</h3>
+
+            <p>Publikasi, tabel statistik, dan Berita Resmi Statistik.</p>
+
+            <span class="text-link">
+              Buka referensi
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR TEAM -->
+
+    <section class="section team-section" id="team">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow centered">
+            <span>05</span>
+            THE PEOPLE BEHIND THE PROJECT
+          </div>
+
+          <h2 class="section-title">Meet Our <span>Team.</span></h2>
+
+          <p>
+            Tim di balik penyusunan dan pengembangan pemetaan proses bisnis
+            Survei KSA berbasis GSBPM.
+          </p>
+        </div>
+
+        <div class="team-grid" id="teamGrid">
+          <!-- Anggota tim dibuat oleh JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-main">
+          <!-- PROJECT IDENTITY -->
+
+          <div class="footer-brand">
+            <h2>GSBPM<span>.</span>KSA</h2>
+
+            <p>
+              Pemetaan proses bisnis Survei Kerangka Sampel Area berdasarkan
+              Generic Statistical Business Process Model.
+            </p>
+          </div>
+
+          <!-- INSTITUTION -->
+
+          <div class="footer-institution">
+            <span class="footer-label"> INSTANSI </span>
+
+            <strong> Badan Pusat Statistik </strong>
+
+            <p>Provinsi Sulawesi Barat</p>
+
+            <a href="https://sulbar.bps.go.id/" target="_blank" rel="noopener">
+              sulbar.bps.go.id
+
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+
+          <!-- INTERNSHIP PROGRAM -->
+
+          <div class="footer-program">
+            <span class="footer-label"> PROGRAM MAGANG </span>
+
+            <strong> MagangHub Kemnaker </strong>
+
+            <p>Angkatan II Batch 1</p>
+
+            <span class="footer-program-caption">
+              Kementerian Ketenagakerjaan Republik Indonesia
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="year">2026</span>
+            GSBPM.KSA — MagangHub Kemnaker Angkatan II Batch 1.
+          </p>
+
+          <a href="#beranda">
+            Kembali ke atas
+
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
