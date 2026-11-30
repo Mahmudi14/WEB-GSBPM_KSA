@@ -477,10 +477,6 @@ function renderPhaseDetail() {
             <div><h4>Output Kegiatan</h4><p>${escapeHTML(phase.output)}</p>${phase.note ? `<small>${escapeHTML(phase.note)}</small>` : ""}</div>
           </div>
         </div>
-        <div class="draft-note">
-          ${icon("info")}
-          <span>Sumber: hasil pengumpulan data GSBPM Survei KSA, halaman ${activePhase < 4 ? "3" : "4"}; <a href="https://unece.github.io/GSBPM-5.2/" target="_blank" rel="noopener">GSBPM 5.2 UNECE</a> dan metadata BPS. Pemetaan disajikan pada tingkat fase, bukan prosedur operasional lengkap.</span>
-        </div>
         <div class="phase-navigation">
           <button type="button" id="prevPhase" ${activePhase === 0 ? "disabled" : ""}><span aria-hidden="true">←</span>${activePhase > 0 ? escapeHTML(phases[activePhase - 1].title) : "Sebelumnya"}</button>
           <button type="button" id="nextPhase" ${activePhase === phases.length - 1 ? "disabled" : ""}>${activePhase < phases.length - 1 ? escapeHTML(phases[activePhase + 1].title) : "Selesai"}<span aria-hidden="true">→</span></button>
