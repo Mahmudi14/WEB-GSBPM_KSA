@@ -9,7 +9,7 @@
       content="Pemetaan proses bisnis Survei Kerangka Sampel Area berdasarkan Generic Statistical Business Process Model."
     />
 
-    <title>GSBPM.KSA — Eksplorasi Proses Bisnis Statistik</title>
+    <title>GSBPM.KSA - Eksplorasi Proses Bisnis Statistik</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,8 +17,8 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=1.5" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=1.8" />
+    <script src="script.js?v=1.8" defer></script>
   </head>
 
   <body>
@@ -73,8 +73,17 @@
                 <span class="nav-arrow">↗</span>
               </a>
 
-              <a href="#team" class="nav-link">
+              <a href="#infografis" class="nav-link">
                 <span class="nav-index">05</span>
+                <div>
+                  <strong>Infografis</strong>
+                  <small>Visualisasi delapan fase GSBPM</small>
+                </div>
+                <span class="nav-arrow">↗</span>
+              </a>
+
+              <a href="#team" class="nav-link">
+                <span class="nav-index">06</span>
                 <div>
                   <strong>Tim</strong>
                   <small>Orang-orang di balik proyek</small>
@@ -398,9 +407,10 @@
             </p>
 
             <p>
-              Pada KSA Padi, pengamatan dilakukan setiap bulan terhadap kondisi
-              dan fase pertumbuhan tanaman padi pada titik sampel terpilih untuk
-              menghasilkan estimasi luas fase tanaman, termasuk luas panen.
+              KSA Padi dan KSA Jagung dilaksanakan setiap bulan melalui
+              pengamatan kondisi lahan dan fase pertumbuhan tanaman pada titik
+              sampel terpilih. Hasil pengamatan digunakan untuk mengestimasi
+              luas fase tanaman, luas panen, dan potensi panen.
             </p>
 
             <p>
@@ -452,20 +462,20 @@
             </h2>
 
             <p>
-              Telusuri setiap fase dan subproses GSBPM dalam penyelenggaraan
-              Survei Kerangka Sampel Area.
+              Telusuri kegiatan, pihak yang terlibat, dan output pada setiap
+              fase GSBPM dalam penyelenggaraan Survei KSA Padi dan Jagung.
             </p>
           </div>
 
           <div class="stat-strip reveal">
             <div class="stat-item">
-              <strong>08<span>.</span></strong>
+              <strong>08</strong>
               <small>Fase Utama</small>
             </div>
 
             <div class="stat-item">
-              <strong id="subprocessCount">44</strong>
-              <small>Subproses</small>
+              <strong>02</strong>
+              <small>Komoditas</small>
             </div>
 
             <div class="stat-item">
@@ -475,7 +485,11 @@
           </div>
 
           <div class="explorer-layout" id="explorerLayout">
-            <aside class="phase-sidebar" id="phaseSidebar">
+            <aside
+              class="phase-sidebar"
+              id="phaseSidebar"
+              aria-label="Navigasi fase GSBPM"
+            >
               <div class="sidebar-heading">
                 <span>PROCESS NAVIGATION</span>
                 <h3>Fase GSBPM</h3>
@@ -491,7 +505,7 @@
 
               <div class="sidebar-footer">
                 <span data-icon="layers"></span>
-                <span>8 fase · 44 subproses</span>
+                <span>8 fase · KSA Padi dan Jagung</span>
               </div>
             </aside>
 
@@ -501,66 +515,84 @@
           </div>
 
           <noscript>
-            Aktifkan JavaScript untuk menjelajahi fase dan subproses.
+            Aktifkan JavaScript untuk menjelajahi delapan fase GSBPM.
           </noscript>
         </div>
       </section>
 
-      <section class="section references-section" id="referensi">
+      <section class="section infographic-section" id="infografis">
         <div class="container">
           <div class="section-heading reveal">
             <div class="eyebrow centered">
               <span>04</span>
-              REFERENCES
+              INFOGRAPHIC
             </div>
-
-            <h2 class="section-title">Sumber dan <span>Referensi.</span></h2>
-
-            <p>Rujukan dalam penyusunan pemetaan proses bisnis Survei KSA.</p>
+            <h2 class="section-title">
+              Visualisasi Proses <span>Bisnis GSBPM.</span>
+            </h2>
+            <p>
+              Rangkuman delapan fase GSBPM dalam penyelenggaraan Survei Kerangka
+              Sampel Area.
+            </p>
           </div>
 
-          <div class="reference-grid">
+          <figure class="infographic-frame reveal">
             <a
-              class="reference-card reveal"
-              href="https://unece.github.io/GSBPM-5.2/"
+              class="infographic-image-link"
+              id="infographicOpen"
+              href="assets/infographics/gsbpm-ksa.jpg"
               target="_blank"
               rel="noopener"
+              aria-label="Perbesar infografis GSBPM"
             >
-              <div class="reference-icon" data-icon="book"></div>
-              <small>UNECE</small>
-              <h3>GSBPM Version 5.2</h3>
-              <p>Dokumentasi resmi kerangka proses bisnis statistik.</p>
-              <span class="text-link">Buka referensi ↗</span>
+              <img
+                id="infographicImage"
+                src="assets/infographics/gsbpm-ksa.jpg"
+                alt="Infografis delapan fase GSBPM dalam Survei KSA Padi dan Jagung"
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-
-            <a
-              class="reference-card reveal"
-              href="https://sirusa.web.bps.go.id/metadata/kegiatan/d031f3c5-6459-bedd-7b0e-c0fe15bed71d"
-              target="_blank"
-              rel="noopener"
+            <div
+              class="infographic-placeholder"
+              id="infographicPlaceholder"
+              hidden
             >
-              <div class="reference-icon" data-icon="database"></div>
-              <small>BADAN PUSAT STATISTIK</small>
-              <h3>Metadata Survei KSA</h3>
-              <p>
-                Informasi kegiatan, konsep, variabel, dan metodologi KSA Padi.
-              </p>
-              <span class="text-link">Buka referensi ↗</span>
-            </a>
-
-            <a
-              class="reference-card reveal"
-              href="https://sulbar.bps.go.id/"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="reference-icon" data-icon="chart"></div>
-              <small>BPS SULAWESI BARAT</small>
-              <h3>Publikasi Statistik</h3>
-              <p>Publikasi, tabel statistik, dan Berita Resmi Statistik.</p>
-              <span class="text-link">Buka referensi ↗</span>
-            </a>
-          </div>
+              <span data-icon="image"></span>
+              <strong>Infografis GSBPM belum tersedia</strong>
+              <p>Gambar akan ditampilkan setelah tersedia.</p>
+            </div>
+            <figcaption class="infographic-caption">
+              <div>
+                <strong>GSBPM — Survei KSA</strong>
+                <small>Delapan fase proses bisnis statistik</small>
+              </div>
+              <div class="infographic-actions" id="infographicActions">
+                <button
+                  type="button"
+                  class="infographic-button"
+                  id="infographicExpand"
+                  disabled
+                >
+                  <span data-icon="expand"></span> Perbesar
+                </button>
+                <a
+                  class="infographic-button primary"
+                  id="infographicDownload"
+                  href="assets/infographics/gsbpm-ksa.jpg"
+                  download
+                  aria-disabled="true"
+                  hidden
+                >
+                  <span data-icon="download"></span> Unduh
+                </a>
+              </div>
+            </figcaption>
+          </figure>
+          <p class="infographic-source">
+            Sumber substansi: hasil pengumpulan data GSBPM Survei KSA, kerangka
+            GSBPM 5.2 UNECE, dan metadata BPS.
+          </p>
         </div>
       </section>
 
@@ -582,7 +614,66 @@
             <div class="team-program">MagangHub Batch I tahun 2026</div>
           </div>
 
-          <div class="team-grid" id="teamGrid"></div>
+          <div class="team-display" id="teamDisplay">
+            <div class="team-view-actions">
+              <button
+                class="team-view-toggle"
+                id="teamViewToggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="teamGrid"
+              >
+                <span data-icon="expand"></span>
+                <span id="teamViewLabel">Lihat Semua Anggota</span>
+                <span class="team-view-count" id="teamViewCount">11</span>
+              </button>
+            </div>
+            <div
+              class="team-carousel"
+              id="teamCarousel"
+              role="region"
+              aria-label="Carousel anggota tim"
+            >
+              <div class="team-stage" id="teamStage"></div>
+              <div class="team-carousel-controls">
+                <button
+                  class="team-round-control"
+                  id="teamPrev"
+                  type="button"
+                  aria-label="Anggota sebelumnya"
+                >
+                  ←
+                </button>
+                <span class="team-counter" id="teamCounter">01 / 11</span>
+                <button
+                  class="team-round-control"
+                  id="teamPause"
+                  type="button"
+                  aria-label="Jeda animasi"
+                  aria-pressed="false"
+                >
+                  <span data-icon="pause"></span>
+                </button>
+                <button
+                  class="team-round-control"
+                  id="teamNext"
+                  type="button"
+                  aria-label="Anggota selanjutnya"
+                >
+                  →
+                </button>
+              </div>
+              <div
+                class="team-dots"
+                id="teamDots"
+                aria-label="Pilih anggota tim"
+              ></div>
+              <p class="team-carousel-hint">
+                Geser atau pilih anggota untuk melihat lebih dekat.
+              </p>
+            </div>
+            <div class="team-grid" id="teamGrid" hidden></div>
+          </div>
         </div>
       </section>
     </main>
@@ -620,5 +711,58 @@
         </div>
       </div>
     </footer>
+    <dialog
+      class="infographic-dialog"
+      id="infographicDialog"
+      aria-labelledby="infographicDialogTitle"
+    >
+      <div class="infographic-toolbar">
+        <div class="infographic-dialog-heading">
+          <h2 id="infographicDialogTitle">Infografis GSBPM</h2>
+          <small>Geser gambar saat diperbesar.</small>
+        </div>
+        <div class="infographic-tools">
+          <button type="button" id="zoomOut" aria-label="Perkecil gambar">
+            −
+          </button>
+          <button
+            type="button"
+            id="zoomReset"
+            aria-label="Sesuaikan gambar ke layar"
+          >
+            Pas layar
+          </button>
+          <button type="button" id="zoomIn" aria-label="Perbesar gambar">
+            +
+          </button>
+          <a
+            id="dialogDownload"
+            href="assets/infographics/gsbpm-ksa.jpg"
+            download
+            aria-label="Unduh infografis"
+            ><span data-icon="download"></span
+          ></a>
+          <button
+            type="button"
+            id="infographicClose"
+            aria-label="Tutup infografis"
+            autofocus
+          >
+            ×
+          </button>
+        </div>
+      </div>
+      <div
+        class="infographic-viewport"
+        id="infographicViewport"
+        tabindex="0"
+        aria-label="Area gambar infografis, dapat digulir saat diperbesar"
+      >
+        <img
+          id="infographicFull"
+          alt="Infografis delapan fase GSBPM dalam Survei KSA"
+        />
+      </div>
+    </dialog>
   </body>
 </html>
