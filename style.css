@@ -2920,3 +2920,119 @@ body.infographic-locked {
 #teamNext::before {
   transform: translate(-65%, -50%) rotate(45deg);
 }
+
+.cycle-diagram {
+  --cycle-duration: 30s;
+  position: relative;
+  display: block;
+  width: min(410px, 100%);
+  height: auto;
+  margin: 24px auto;
+  overflow: visible;
+  font-family: var(--font-body);
+  filter: drop-shadow(0 8px 12px #123d3512);
+}
+
+.cycle-diagram > .cycle-wheel {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: cycle-rotate var(--cycle-duration) linear infinite;
+}
+
+.cycle-segments use {
+  stroke: #f2f6ef;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.cycle-label {
+  transform-box: view-box;
+  transform-origin: var(--cx) var(--cy);
+  animation: cycle-counter-rotate var(--cycle-duration) linear infinite;
+}
+
+.cycle-number,
+.cycle-name {
+  fill: #ffffff;
+  text-anchor: middle;
+  font-family: var(--font-body);
+  pointer-events: none;
+}
+
+.cycle-number {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  opacity: 0.75;
+}
+
+.cycle-name {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.cycle-center-title {
+  fill: #173f35;
+  font-size: 30px;
+  font-weight: 700;
+  text-anchor: middle;
+  letter-spacing: -0.7px;
+}
+
+.cycle-center-subtitle {
+  fill: #648076;
+  font-size: 11px;
+  font-weight: 400;
+  text-anchor: middle;
+}
+
+@keyframes cycle-counter-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (hover: hover) {
+  .gsbpm-visual:hover .cycle-wheel,
+  .gsbpm-visual:hover .cycle-label {
+    animation-play-state: paused;
+  }
+}
+
+.cycle-diagram:focus .cycle-wheel,
+.cycle-diagram:focus .cycle-label {
+  animation-play-state: paused;
+}
+
+@media (max-width: 760px) {
+  .gsbpm-visual {
+    padding: 18px 12px;
+  }
+
+  .cycle-diagram {
+    width: min(350px, 100%);
+    margin: 24px auto;
+  }
+
+  .visual-caption {
+    margin-left: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cycle-diagram > .cycle-wheel,
+  .cycle-label {
+    animation: none;
+  }
+}
+#gsbpm .section-content p,
+#ksa .section-content p {
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.85;
+}
