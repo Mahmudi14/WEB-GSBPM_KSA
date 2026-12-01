@@ -2165,22 +2165,6 @@ svg {
   }
 }
 
-.cycle-diagram > g {
-  transform-box: view-box;
-  transform-origin: 50% 50%;
-  animation: cycle-rotate 10s linear infinite;
-}
-
-@keyframes cycle-rotate {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 @media (hover: hover) {
   .gsbpm-visual:hover .cycle-diagram > g {
     animation-play-state: paused;
@@ -3035,4 +3019,145 @@ body.infographic-locked {
   text-align: justify;
   text-justify: inter-word;
   line-height: 1.85;
+}
+
+.cycle-diagram {
+  --cycle-duration: 30s;
+  position: relative;
+  display: block;
+  width: min(410px, 100%);
+  height: auto;
+  margin: 24px auto;
+  overflow: visible;
+  font-family: var(--font-body);
+  filter: drop-shadow(0 10px 16px rgba(18, 61, 53, 0.08));
+}
+
+.cycle-diagram > .cycle-wheel {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: cycle-rotate var(--cycle-duration) linear infinite;
+}
+
+.cycle-segments use {
+  stroke: #f3f7f1;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.cycle-label {
+  transform-box: view-box;
+  transform-origin: var(--cx) var(--cy);
+  animation: cycle-counter-rotate var(--cycle-duration) linear infinite;
+}
+
+.cycle-number,
+.cycle-name {
+  fill: #ffffff;
+  text-anchor: middle;
+  font-family: var(--font-body);
+  pointer-events: none;
+}
+
+.cycle-number {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  opacity: 0.82;
+}
+
+.cycle-name {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.cycle-center-title {
+  fill: #173f35;
+  font-size: 30px;
+  font-weight: 700;
+  text-anchor: middle;
+  letter-spacing: -0.7px;
+}
+
+.cycle-center-subtitle {
+  fill: #648076;
+  font-size: 11px;
+  font-weight: 400;
+  text-anchor: middle;
+}
+
+@keyframes cycle-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cycle-counter-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (hover: hover) {
+  .gsbpm-visual:hover .cycle-wheel,
+  .gsbpm-visual:hover .cycle-label {
+    animation-play-state: paused;
+  }
+}
+
+.cycle-diagram:focus .cycle-wheel,
+.cycle-diagram:focus .cycle-label {
+  animation-play-state: paused;
+}
+
+@media (max-width: 760px) {
+  .cycle-diagram {
+    width: min(350px, 100%);
+    margin: 20px auto;
+  }
+
+  .cycle-name {
+    font-size: 12px;
+  }
+
+  .cycle-number {
+    font-size: 10px;
+  }
+
+  .cycle-center-title {
+    font-size: 26px;
+  }
+
+  .cycle-center-subtitle {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cycle-diagram > .cycle-wheel,
+  .cycle-label {
+    animation: none;
+  }
+}
+.cycle-diagram .cycle-number,
+.cycle-diagram .cycle-name {
+  fill: #123d35;
+}
+
+.cycle-diagram .cycle-number {
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+.cycle-diagram .cycle-name {
+  font-weight: 700;
 }
